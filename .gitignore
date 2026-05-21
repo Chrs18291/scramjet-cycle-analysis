@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.egg-info/
+
+# Virtua; enviornments 
+venv/
+env/
+.venv
+
+# Jupyter
+.ibynb_checkpoints/
+
+# Vs Code
+.vscode/
+
+# OS-specific
+.DS_store
+Thumbs.db
+desktop.ini
+
+# Outputs we don't want to track
+*.log
+output/
